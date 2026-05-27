@@ -137,3 +137,7 @@ Mollie must be able to reach this endpoint from the public internet. During loca
 ## Important Behavior
 
 - Paid forms must store submissions. Forms with `store: false` are not supported.
+
+## License
+
+MIT
