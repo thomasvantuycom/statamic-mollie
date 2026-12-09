@@ -14,25 +14,14 @@
     },
     "require": {
         "statamic/cms": "^6.0",
-        "mollie/mollie-api-php": "^3.10",
-        "pixelfear/composer-dist-plugin": "^0.1.6"
+        "mollie/mollie-api-php": "^3.10"
     },
     "require-dev": {
         "orchestra/testbench": "^10.8 || ^11.0",
-        "laravel/pint": "^1.29"
-    },
-    "config": {
-        "allow-plugins": {
-            "pixelfear/composer-dist-plugin": true
-        }
+        "laravel/pint": "^1.29",
+        "phpunit/phpunit": "^12.0"
     },
     "extra": {
-        "download-dist": [
-            {
-                "url": "https://github.com/thomasvantuycom/statamic-mollie/releases/download/{$version}/dist.tar.gz",
-                "path": "resources/dist"
-            }
-        ],
         "statamic": {
             "name": "Mollie",
             "description": "Accept Mollie payments in your forms.",
